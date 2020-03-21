@@ -1,3 +1,3 @@
 # Transport tools
-## zccm_transport_deleted_objects****
+## zccm_transport_deleted_objects
 set object function to D in a transport object, if object does not exist anymore.
